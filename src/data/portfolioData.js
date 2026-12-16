@@ -11,7 +11,7 @@ export const personalInfo = {
   ],
   tagline: "Passionate about building intelligent applications, AI-powered solutions, and reliable software systems.",
   location: "Hyderabad, India",
-  email: "razeena.nishad@email.com",
+  email: "mdrazeenanishad16@gmail.com",
   phone: "+91 XXXXX XXXXX",
   linkedin: "https://linkedin.com/in/razeena-nishad",
   github: "https://github.com/Razeena10",
